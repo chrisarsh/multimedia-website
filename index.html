@@ -60,12 +60,14 @@
       }
     </style>
     <script>
-      if ('serviceWorker' in navigator) {        navigator.serviceWorker.register("sw.js")
-          .then(registration => {
-            console.log('Service Worker registered:', registration);
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker
+          .register("sw.js")
+          .then((registration) => {
+            console.log("Service Worker registered:", registration);
           })
-          .catch(error => {
-            console.error('Service Worker registration failed:', error);
+          .catch((error) => {
+            console.error("Service Worker registration failed:", error);
           });
       }
     </script>
@@ -76,7 +78,7 @@
       <h2>Topic: Matter</h2>
 
       <p class="author">
-        Developed by <strong>Master Christopher Nyavor</strong>
+        Developed by <strong>Master Christopher Nyavor Kwesi</strong>
       </p>
 
       <a href="objectives.html" class="start-btn">Start Lesson</a>
