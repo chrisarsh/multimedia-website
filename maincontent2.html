@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matter</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="manifest" href="manifest.json">
+    <style>
+         body{
+    font-family: 'Roboto', sans-serif;
+    margin:0;
+    background: linear-gradient(to right,#74ebd5,#ACB6E5);
+    
+}
+
+/* Navbar */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#2c3e50;
+    padding:15px 40px;
+}
+
+.logo{
+    color:white;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+}
+
+.nav-links li{
+    margin-left:20px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.nav-links a:hover{
+    color:#f1c40f;
+}
+
+        
+       /* Content container */
+
+.container{
+    width:70%;
+    margin:auto;
+    background:white;
+    padding:30px;
+    margin-top:40px;
+    border-radius:10px;
+    justify-content: center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+li{
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+}
+
+.P1{
+     font-size:18px;
+    line-height:1.6;
+    font-style: oblique;
+}
+.parent{
+   
+ font-size: 18px;
+ line-height: 1.6;
+}
+
+.img1{
+    width: 300px;
+    display: block;
+    margin: auto;
+}
+
+.img2{
+    width: 300px;
+    border-radius: 5px;
+    height: auto;
+   display: block;
+   margin: auto;
+   object-fit: cover;
+}
+.img3{
+    display: block;
+    margin: auto;
+}
+
+.img4{
+    display: block;
+  margin: auto;
+  width: 300px;
+  height: auto;
+  border-radius: 5px;
+  background: transparent; /* ensures no background color */
+}
+.img5{
+    display: block;
+  margin: auto;
+  width: 300px;
+  height: auto;
+  border-radius: 5px;
+}
+button{
+    padding: 10px 70px;
+    background: linear-gradient(to right,#74ebd5,#ACB6E5);
+    display: flex;
+    margin: auto;
+    border-radius: 10px;
+    width: auto;
+    margin-top: 50px;
+}
+a{
+    font-weight: bold;
+}
+a:hover{
+    color: white;
+}
+.next{
+      width:90%;
+    margin:auto;
+    background: whitesmoke;
+    padding:px;
+    margin-top:40px;
+    border-radius:10px;
+    justify-content: auto;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+    </style>
+    <script>navigator.serviceWorker.register('sw.js');</script>
+</head>
+<body>
+<nav class="navbar">
+    <h2 class="logo">The States Of Matter</h2>
+
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Lesson</a></li>
+        <li><a href="#">Video</a></li>
+        <li><a href="#">Help</a></li>
+    </ul>
+</nav>
+<div class="container">
+
+
+<P class="P1">There are four state of matter currently, and they are as follows;</P>
+  
+<ul class="parent">
+
+
+        <li>SOLIDS</li>
+        <p>Solids are a state of matter with a definite shape 
+            and volume, characterized by closely packed 
+            particles that are rigid and resist deformation.</p>
+
+        <img src="images/IOPS1.jpg" class="img1">
+
+         <li>LIQUIDS</li>
+         <P>Liquids are a state of matter characterized by having a definite volume but no fixed
+             shape, meaning they take the shape of their container. They consist of atoms or molecules that are loosely connected by intermolecular bonds,
+             allowing them to flow.</P>
+
+             <img src="images/download.webp" class="img2">
+
+          <li>GASES</li>
+          <P>Gases are one of the three fundamental states of 
+            matter, characterized by having no
+             definite shape or volume. They expand to fill their container and are 
+             composed of particles that are far apart and move freely. Common examples of gases include oxygen, nitrogen, and carbon dioxide. Gases can be classified into different types, such as noble gases, greenhouse gases, and more, each with unique properties and behaviors.
+              Additionally, gases behave differently under various conditions, such as temperature and pressure, which can affect their density and state. 
+            </P>
+            <IMG SRC="images/gas2.webp" class="img3">
+
+           <li>PLASMA</li>
+           <p>Plasma is the fourth state of matter, consisting of a hot, ionized gas containing free electrons 
+            and positive ions. Constituting over 99% of the visible universe including stars, solar wind, and auroras.It is distinct from solids, liquids, and gases due to its electrical conductivity and responsiveness to magnetic fields. On Earth, 
+            it appears in lightning and fluorescent lights. </p>
+
+            <img src="images/fire.avif" class="img4">
+           
+           <div class="next"> 
+            <button>
+                <a href="maincontent3.html"> NEXT→</a>
+            </button>
+            </div>
+
+    
+    </ul>
+    </di>
+
+    
+</body>
+</html>

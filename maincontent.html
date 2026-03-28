@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Matter</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="manifest" href="manifest.json" />
+    <style>
+      body {
+        font-family: "Roboto", sans-serif;
+        margin: 0;
+        background: linear-gradient(to right, #74ebd5, #acb6e5);
+      }
+
+      /* Navbar */
+
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: #2c3e50;
+        padding: 15px 40px;
+      }
+
+      .logo {
+        color: white;
+      }
+
+      .nav-links {
+        list-style: none;
+        display: flex;
+      }
+
+      .nav-links li {
+        margin-left: 20px;
+      }
+
+      .nav-links a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      .nav-links a:hover {
+        color: #f1c40f;
+      }
+
+      /* Content container */
+
+      .container {
+        width: 70%;
+        margin: auto;
+        background: white;
+        padding: 40px;
+        margin-top: 40px;
+        border-radius: 10px;
+        justify-content: center;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+      }
+
+      h1 {
+        text-align: center;
+        color: #2c3e50;
+      }
+
+      p {
+        font-size: 18px;
+        line-height: 1.6;
+      }
+
+      ul {
+        font-size: 17px;
+      }
+
+      /* Video */
+
+      iframe {
+        display: block;
+        margin: auto;
+        margin-top: 20px;
+      }
+      .btn {
+        padding: 10px 12px;
+        width: 100px;
+        height: 20px;
+        margin-top: 50px;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        background: linear-gradient(to right, #74ebd5, #acb6e5);
+        color: black;
+        font-weight: 800px;
+        text-align: center;
+      }
+      .next{
+       width:90%;
+    margin:auto;
+    background: whitesmoke;
+    padding:px;
+    margin-top:40px;
+    border-radius:10px;
+    justify-content: auto;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+      }
+      .btn:hover {
+        background-color: darkblue;
+      }
+    </style>
+    <script>
+      navigator.serviceWorker.register("sw.js");
+    </script>
+  </head>
+  <body></body>
+</html>
+
+<body>
+  <nav class="navbar">
+    <h2 class="logo">Science Lesson</h2>
+
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Lesson</a></li>
+      <li><a href="#">Video</a></li>
+      <li><a href="#">Help</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <h1>What is Matter?</h1>
+
+    <p>Matter is anything that has mass and occupies space.</p>
+
+    <p>
+      Examples include things we can see and things we cannot see but still
+      exist.
+    </p>
+
+    <ul>
+      <li>Book</li>
+      <li>Stone</li>
+      <li>Table</li>
+    </ul>
+
+    <p>Now pause and identify anything that is matter around you.</p>
+
+    <ul>
+      <li>Mass means the amount of material in something.</li>
+      <li>Occupies space means it takes up room.</li>
+    </ul>
+
+    <h2>Watch Lesson Video</h2>
+
+    <iframe
+      width="560"
+      height="315"
+      src="https://youtube.com/embed/zMSG3i0piOI?si=N0T0SldjrYTz9Vz8"
+      
+      title="Matter Lesson"
+      allowfullscreen
+    >
+    </iframe>
+
+   <div class="Next"> 
+    <button><a href="maincontent2.html" class="btn">NEXT</a>
+      <button>
+  </div>
+</body>

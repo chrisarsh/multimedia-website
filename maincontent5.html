@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz on States of Matter</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="manifest" href="manifest.json">
+    <style>
+         body{
+    font-family: 'Roboto', sans-serif;
+    margin:0;
+    text-align: justify;
+    background: linear-gradient(to right,#74ebd5,#ACB6E5);
+    
+}
+
+/* Navbar */ 
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#2c3e50;
+    padding:15px 40px;
+}
+
+.logo{
+    color:white;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+}
+
+.nav-links li{
+    margin-left:20px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.nav-links a:hover{
+    color:#f1c40f;
+}
+
+        
+       /* Content container */
+
+.container{
+    width:70%;
+    margin:auto;
+    background:white;
+    padding:30px;
+    margin-top:40px;
+    border-radius:10px;
+    justify-content: center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.title{
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+}
+
+.P1{
+     font-size:18px;
+    line-height:1.6;
+    font-style: oblique;
+}
+.parent{
+   
+ font-size: 18px;
+ line-height: 1.6;
+}
+
+button{
+    padding: 10px 120px;
+    background: linear-gradient(to right,#74ebd5,#ACB6E5);
+    display: flex;
+    margin: auto;
+    border-radius: 8px;
+    width: auto;
+    border: none;
+    margin-top: 50px;
+    font-size: 16px;
+}
+a{
+    font-weight: bold;
+}
+a:hover{
+    color: white;
+}
+.next{
+      width:90%;
+    margin:auto;
+    background: whitesmoke;
+    padding:20px;
+    margin-top:40px;
+    border-radius:10px;
+    justify-content: auto;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+iframe{
+    display: block; /*make it block so margin works*/
+    margin: auto; /*Horizontally center*/
+}
+
+.question {
+    margin-bottom: 20px;
+}
+
+.feedback {
+    margin-top: 10px;
+    font-weight: bold;
+}
+    </style>
+    <script>navigator.serviceWorker.register('sw.js');</script>
+</head>
+<body>
+<nav class="navbar">
+    <h2 class="logo">Quiz on States of Matter</h2>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">Lesson</a></li>
+        <li><a href="#">Video</a></li>
+        <li><a href="#">Help</a></li>
+    </ul>
+</nav>
+<div class="container">
+
+<h2>Test Your Knowledge: States of Matter</h2>
+<p>Answer the following questions. Feedback will appear after you select an answer.</p>
+
+<div class="question">
+    <p>1. Which state of matter has a fixed shape and volume?</p>
+    <input type="radio" name="q1" value="solid" id="q1a" onchange="checkAnswer(1, 'solid')"><label for="q1a">Solid</label><br>
+    <input type="radio" name="q1" value="liquid" id="q1b" onchange="checkAnswer(1, 'liquid')"><label for="q1b">Liquid</label><br>
+    <input type="radio" name="q1" value="gas" id="q1c" onchange="checkAnswer(1, 'gas')"><label for="q1c">Gas</label><br>
+    <div id="feedback1" class="feedback"></div>
+</div>
+
+<div class="question">
+    <p>2. Which state of matter can flow but has a fixed volume?</p>
+    <input type="radio" name="q2" value="solid" id="q2a" onchange="checkAnswer(2, 'liquid')"><label for="q2a">Solid</label><br>
+    <input type="radio" name="q2" value="liquid" id="q2b" onchange="checkAnswer(2, 'liquid')"><label for="q2b">Liquid</label><br>
+    <input type="radio" name="q2" value="gas" id="q2c" onchange="checkAnswer(2, 'gas')"><label for="q2c">Gas</label><br>
+    <div id="feedback2" class="feedback"></div>
+</div>
+
+<div class="question">
+    <p>3. Which state of matter has no fixed shape or volume?</p>
+    <input type="radio" name="q3" value="solid" id="q3a" onchange="checkAnswer(3, 'gas')"><label for="q3a">Solid</label><br>
+    <input type="radio" name="q3" value="liquid" id="q3b" onchange="checkAnswer(3, 'gas')"><label for="q3b">Liquid</label><br>
+    <input type="radio" name="q3" value="gas" id="q3c" onchange="checkAnswer(3, 'gas')"><label for="q3c">Gas</label><br>
+    <div id="feedback3" class="feedback"></div>
+</div>
+
+<div class="question">
+    <p>4. Which state of matter conducts electricity and is found at high temperatures?</p>
+    <input type="radio" name="q4" value="plasma" id="q4a" onchange="checkAnswer(4, 'plasma')"><label for="q4a">Plasma</label><br>
+    <input type="radio" name="q4" value="solid" id="q4b" onchange="checkAnswer(4, 'plasma')"><label for="q4b">Solid</label><br>
+    <input type="radio" name="q4" value="liquid" id="q4c" onchange="checkAnswer(4, 'plasma')"><label for="q4c">Liquid</label><br>
+    <div id="feedback4" class="feedback"></div>
+</div>
+
+<div class="question">
+    <p>5. Which state of matter has particles that are tightly packed together?</p>
+    <input type="radio" name="q5" value="solid" id="q5a" onchange="checkAnswer(5, 'solid')"><label for="q5a">Solid</label><br>
+    <input type="radio" name="q5" value="liquid" id="q5b" onchange="checkAnswer(5, 'liquid')"><label for="q5b">Liquid</label><br>
+    <input type="radio" name="q5" value="gas" id="q5c" onchange="checkAnswer(5, 'gas')"><label for="q5c">Gas</label><br>
+    <div id="feedback5" class="feedback"></div>
+</div>
+
+<div class="question">
+    <p>6. In which state of matter do particles slide past each other?</p>
+    <input type="radio" name="q6" value="solid" id="q6a" onchange="checkAnswer(6, 'liquid')"><label for="q6a">Solid</label><br>
+    <input type="radio" name="q6" value="liquid" id="q6b" onchange="checkAnswer(6, 'liquid')"><label for="q6b">Liquid</label><br>
+    <input type="radio" name="q6" value="gas" id="q6c" onchange="checkAnswer(6, 'gas')"><label for="q6c">Gas</label><br>
+    <div id="feedback6" class="feedback"></div>
+</div>
+
+<div class="question">
+    <p>7. Which state of matter has particles that are far apart and move quickly?</p>
+    <input type="radio" name="q7" value="solid" id="q7a" onchange="checkAnswer(7, 'gas')"><label for="q7a">Solid</label><br>
+    <input type="radio" name="q7" value="liquid" id="q7b" onchange="checkAnswer(7, 'gas')"><label for="q7b">Liquid</label><br>
+    <input type="radio" name="q7" value="gas" id="q7c" onchange="checkAnswer(7, 'gas')"><label for="q7c">Gas</label><br>
+    <div id="feedback7" class="feedback"></div>
+</div>
+
+<div class="question">
+    <p>8. Which state of matter is ionized and conducts electricity?</p>
+    <input type="radio" name="q8" value="plasma" id="q8a" onchange="checkAnswer(8, 'plasma')"><label for="q8a">Plasma</label><br>
+    <input type="radio" name="q8" value="solid" id="q8b" onchange="checkAnswer(8, 'plasma')"><label for="q8b">Solid</label><br>
+    <input type="radio" name="q8" value="gas" id="q8c" onchange="checkAnswer(8, 'plasma')"><label for="q8c">Gas</label><br>
+    <div id="feedback8" class="feedback"></div>
+</div>
+
+<div class="question">
+    <p>9. Which state of matter cannot be compressed easily?</p>
+    <input type="radio" name="q9" value="solid" id="q9a" onchange="checkAnswer(9, 'solid')"><label for="q9a">Solid</label><br>
+    <input type="radio" name="q9" value="liquid" id="q9b" onchange="checkAnswer(9, 'liquid')"><label for="q9b">Liquid</label><br>
+    <input type="radio" name="q9" value="gas" id="q9c" onchange="checkAnswer(9, 'gas')"><label for="q9c">Gas</label><br>
+    <div id="feedback9" class="feedback"></div>
+</div>
+
+<div class="question">
+    <p>10. Which state of matter takes the shape of its container but has a fixed volume?</p>
+    <input type="radio" name="q10" value="solid" id="q10a" onchange="checkAnswer(10, 'liquid')"><label for="q10a">Solid</label><br>
+    <input type="radio" name="q10" value="liquid" id="q10b" onchange="checkAnswer(10, 'liquid')"><label for="q10b">Liquid</label><br>
+    <input type="radio" name="q10" value="gas" id="q10c" onchange="checkAnswer(10, 'gas')"><label for="q10c">Gas</label><br>
+    <div id="feedback10" class="feedback"></div>
+</div>
+
+<div id="scoreSection" style="display:none; margin-top: 20px; padding: 20px; background: white; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+    <h3>Your Results</h3>
+    <p>Score: <span id="score">0</span>/20</p>
+    <p>Remark: <span id="remark"></span></p>
+    <button onclick="retryQuiz()" style="padding: 10px 20px; background: #74ebd5; border: none; border-radius: 5px; color: white; cursor: pointer;">Try Again</button>
+</div>
+
+ <div class="next">
+            <button>
+                <a href="index.html"> Finish →</a>
+            </button>
+            </div>
+            
+<script>
+let score = 0;
+let answered = [false, false, false, false, false, false, false, false, false, false];
+
+function checkAnswer(question, correct) {
+    const selected = document.querySelector(`input[name="q${question}"]:checked`);
+    const feedback = document.getElementById(`feedback${question}`);
+    if (selected && !answered[question-1]) {
+        answered[question-1] = true;
+        if (selected.value === correct) {
+            score += 2;
+            feedback.textContent = "Correct! +2 marks.";
+            feedback.style.color = "green";
+        } else {
+            feedback.textContent = "Incorrect. The correct answer is " + correct + ".";
+            feedback.style.color = "red";
+        }
+        updateScore();
+    }
+}
+
+function updateScore() {
+    document.getElementById('score').textContent = score;
+    let remark = '';
+    if (score >= 18) remark = 'Excellent!';
+    else if (score >= 14) remark = 'Good job!';
+    else if (score >= 10) remark = 'Fair. Keep practicing.';
+    else remark = 'Needs improvement. Try again.';
+    document.getElementById('remark').textContent = remark;
+    document.getElementById('scoreSection').style.display = 'block';
+}
+
+function retryQuiz() {
+    score = 0;
+    answered = [false, false, false, false, false, false, false, false, false, false];
+    // Clear all radios
+    const radios = document.querySelectorAll('input[type="radio"]');
+    radios.forEach(radio => radio.checked = false);
+    // Clear feedback
+    for (let i = 1; i <= 10; i++) {
+        document.getElementById(`feedback${i}`).textContent = '';
+    }
+    document.getElementById('scoreSection').style.display = 'none';
+}
+</script>
+</body>
+</html>
